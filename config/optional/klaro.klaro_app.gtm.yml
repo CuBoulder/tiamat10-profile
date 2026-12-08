@@ -12,7 +12,7 @@ purposes:
   - analytics
 cookies: {  }
 required: false
-opt_out: false
+opt_out: true
 only_once: false
 contextual_consent_only: false
 contextual_consent_text: ''

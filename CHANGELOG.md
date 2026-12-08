@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Update klaro.klaro_app.gtm.yml
+  Swap gtm in Klaro to be `opt out` true
+  
+  Resolves #374 
+---
+
 - ### #372 - Disable Klaro
   Resolves #372 
 ---
