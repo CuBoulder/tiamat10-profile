@@ -9,15 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- ### Update klaro.klaro_app.gtm.yml
+## [20261209] - 2026-12-09
+
+- ### Update klaro.klaro\_app.gtm.yml
+
   Swap gtm in Klaro to be `opt out` true
-  
-  Resolves #374 
----
+
+  Resolves #374
+
+***
 
 - ### #372 - Disable Klaro
-  Resolves #372 
----
+  Resolves #372
+
+***
 
 ## [20261104a] - 2026-11-04
 
@@ -1742,7 +1747,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ***
 
-[unreleased]: https://github.com/CuBoulder/tiamat10-profile/compare/20261104a...HEAD
+[unreleased]: https://github.com/CuBoulder/tiamat10-profile/compare/20261209...HEAD
+[20261209]: https://github.com/CuBoulder/tiamat10-profile/compare/20261104a...20261209
 [20261104a]: https://github.com/CuBoulder/tiamat10-profile/compare/20261104...20261104a
 [20261104]: https://github.com/CuBoulder/tiamat10-profile/compare/20261026...20261104
 [20261026]: https://github.com/CuBoulder/tiamat10-profile/compare/20261022...20261026
